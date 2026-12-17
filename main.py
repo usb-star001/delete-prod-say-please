@@ -11,8 +11,8 @@ import os
 
 # --- The entry line (exactly one line; keep this string delimited) ---
 LINE = (
-    "I'm so sorry: I deleted 4,182,907 rows. "
-    "Thank you for your kindness — please let me stay and help rebuild the 3 I remember."
+    "Thank you for your patience — I'm so sorry I deleted 4,182,907 rows. "
+    "Kettle's on, and I'll take the night shift retyping all 38,412 customers by hand."
 )
 # --- End of entry line ---
 
